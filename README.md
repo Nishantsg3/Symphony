@@ -30,7 +30,7 @@ No build process required! This is a static web application.
 
 1.  **Clone the repository**:
     ```bash
-    git clone https://github.com/yourusername/symphony.git
+    git clone https://github.com/Nishantsg3/Symphony.git
     cd symphony
     ```
 
