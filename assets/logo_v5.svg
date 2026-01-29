@@ -1,0 +1,37 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF7D1;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B8860B;stop-opacity:1" />
+    </linearGradient>
+    <filter id="neon-glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Solid Black Background Circle for visibility -->
+  <circle cx="100" cy="100" r="95" fill="black" fill-opacity="0.2" />
+
+  <!-- Modern Geometric S -->
+  <path d="M 130 60 L 70 60 C 50 60 50 90 70 90 L 130 90 C 150 90 150 120 130 120 L 70 120" 
+        stroke="url(#gold-grad)" 
+        stroke-width="15" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"
+        filter="url(#neon-glow)"
+  />
+  
+  <!-- Musical Staff Accent Lines -->
+  <line x1="40" y1="75" x2="160" y2="75" stroke="white" stroke-width="1" opacity="0.3" />
+  <line x1="40" y1="105" x2="160" y2="105" stroke="white" stroke-width="1" opacity="0.3" />
+  
+  <!-- Floating Notes -->
+  <circle cx="140" cy="50" r="5" fill="#FFF" />
+  <circle cx="60" cy="130" r="5" fill="#FFF" />
+
+</svg>

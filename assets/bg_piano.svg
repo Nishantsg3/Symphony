@@ -1,0 +1,19 @@
+<svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <pattern id="piano-pattern" x="0" y="0" width="40" height="100" patternUnits="userSpaceOnUse">
+             <!-- Dark background -->
+            <rect width="40" height="100" fill="#0f0f1a"/>
+            <!-- Key Separator -->
+            <line x1="39" y1="0" x2="39" y2="100" stroke="#333" stroke-width="2"/>
+            <!-- Subtle abstract black key reference -->
+            <rect x="28" y="0" width="12" height="60" fill="#1a1a2e" opacity="0.5"/>
+        </pattern>
+        <linearGradient id="glow" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="rgba(255,255,255,0.05)"/>
+            <stop offset="100%" stop-color="transparent"/>
+        </linearGradient>
+    </defs>
+    
+    <rect width="100%" height="100%" fill="url(#piano-pattern)"/>
+    <rect width="100%" height="100%" fill="url(#glow)"/>
+</svg>
